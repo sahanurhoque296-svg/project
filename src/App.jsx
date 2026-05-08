@@ -11,21 +11,17 @@ function App() {
 
   return (
     <div className="container">
-      <div className="card">
-        <h1>Secret Manager Demo</h1>
+      <h1 className="title">Secret Manager Demo</h1>
+      <p className="subtitle">
+        React + Environment Variables + Netlify
+      </p>
 
-        <p className="subtitle">
-          React + Environment Variables + Netlify
-        </p>
-
-        <div className="message-grid">
-          {messages.map((msg, index) => (
-            <div className="message-box" key={index}>
-              <span className="number">0{index + 1}</span>
-              <p>{msg}</p>
-            </div>
-          ))}
-        </div>
+      <div className="cards">
+        {messages.map((msg, index) => (
+          <div className="card" key={index}>
+            {msg}
+          </div>
+        ))}
       </div>
     </div>
   );

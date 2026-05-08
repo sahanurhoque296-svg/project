@@ -1,63 +1,43 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
 body {
+  margin: 0;
   font-family: Arial, sans-serif;
-  background: linear-gradient(135deg, #0f172a, #1e293b);
-  min-height: 100vh;
+  background: #144747;
+  color: rgb(238, 239, 240);
 }
 
 .container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
   min-height: 100vh;
-  padding: 20px;
-}
-
-.card {
-  width: 100%;
-  max-width: 900px;
-  background: rgba(255, 255, 255, 0.08);
-  backdrop-filter: blur(10px);
-  border-radius: 20px;
   padding: 40px;
-  color: white;
+  text-align: center;
 }
 
-.card h1 {
-  text-align: center;
+.title {
+  font-size: 48px;
   margin-bottom: 10px;
-  font-size: 40px;
 }
 
 .subtitle {
-  text-align: center;
-  margin-bottom: 30px;
-  color: #cbd5e1;
+  font-size: 20px;
+  margin-bottom: 40px;
+  color: #e3e8ee;
 }
 
-.message-grid {
+.cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 20px;
 }
 
-.message-box {
-  background: rgba(255, 255, 255, 0.1);
-  padding: 25px;
-  border-radius: 16px;
+.card {
+  background: #042842;
+  padding: 30px;
+  border-radius: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  transition: 0.3s;
 }
 
-.number {
-  background: #38bdf8;
-  color: black;
-  padding: 8px 14px;
-  border-radius: 50px;
-  font-weight: bold;
-  display: inline-block;
-  margin-bottom: 15px;
+.card:hover {
+  transform: scale(1.05);
+  background: #334155;
 }
